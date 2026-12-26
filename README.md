@@ -9,7 +9,7 @@
 <h3 align="center">Dashboard Canvas Builder for Elixir</h3>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/awksedgreep/timeless_canvas.svg" alt="License"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/TimelessMetrics/timeless_canvas.svg" alt="License"></a>
 </p>
 
 ---
@@ -53,7 +53,7 @@ Timeless repos track `main` rather than pinning dot-release tags:
 ```elixir
 def deps do
   [
-    {:timeless_canvas, github: "awksedgreep/timeless_canvas", branch: "main"}
+    {:timeless_canvas, github: "TimelessMetrics/timeless_canvas", branch: "main"}
   ]
 end
 ```
