@@ -71,7 +71,7 @@ jobs:
 
   # Soft performance tripwire: run the load benchmark and keep the output
   # as an artifact for manual comparison against bench/BASELINE.md. No
-  # failure threshold (log-only) — see PLAN.md Phase 8.
+  # failure threshold (log-only) — see docs/archive/PLAN.md Phase 8.
   bench:
     name: Load benchmark (log-only)
     runs-on: ubuntu-latest
