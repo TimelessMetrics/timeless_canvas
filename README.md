@@ -9,7 +9,7 @@
 <h3 align="center">Dashboard Canvas Builder for Elixir</h3>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/TimelessMetrics/timeless_canvas.svg" alt="License"></a>
+  <a href="LICENSE"><img src="https://raw.githubusercontent.com/TimelessMetrics/timeless_canvas/main/docs/badges/license.svg" alt="License"></a>
 </p>
 
 ---
